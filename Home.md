@@ -1,16 +1,14 @@
 Project, ideas: 
 
-- Color-Rumba: consiste en representar cada nota musical mediante un color, creando patrones y arte para que la gente sorda pueda vivir la música de otra manera. 
+- Color-Rumba: it consists on representing each musical note by a color, creating patterns and art for deaf people. So they can live music in a different way.
 
-- Polígrafo: juego típico entre amigos "jo mai-mai", que dispare una alarma cuando mientes
+- Polígrafo: typical game "jo mai-mai" that turns on an alarm when you lie
 
-- Despertador-móvil: despertador que corra por la habitación y te obligue a levantarte de la cama para pararlo. 
+- Despertador-móvil: alarm-clock that runs around the room and makes you get up from bed to turn it off.  
 
-- Ducha: ducha que calcula la cantidad de agua que se gasta y cambia de color según los litros consumidos o que se ponga fría
+- Ducha: a shower that calculates the quantity of water that you waste and changes the color in base of liters that you have consumed 
 
-- Impresora portátil: impresora que se mueve encima del papel sin necesidad de conectarlo a la corriente. Permite imprimir tamaños de papel grande sin la necesidad de tener un aparato de su medida.
+- Impresora portátil: printer that lets you print on a big paper without using a plotter. It moves around paper without connecting it on the plug.
 
-- Música-Vibración: transmitir la música a través de vibraciones para que los sordos puedan "sentirla". 
-
-
+- Música-Vibración: transmit music through vibration for deaf people. In this way they can feel music
 
